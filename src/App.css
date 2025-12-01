@@ -1,0 +1,45 @@
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-color: #111;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+canvas {
+  width: 80%;
+  height: 50vh;
+}
+
+.app-container {
+  display: flex;
+  gap: 2rem;
+  padding: 2rem;
+  background-color: #111;
+  color: white;
+  font-family: sans-serif;
+  align-items: center;
+  justify-content: center;
+}
+
+.info {
+  flex: 1;
+  max-width: 400px;
+}
+
+.viewer {
+  flex: 2;
+  height: 80vh;
+}
+
+
+h2{color:white;}
